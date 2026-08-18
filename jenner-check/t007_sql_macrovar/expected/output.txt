@@ -1,0 +1,8 @@
+
+  Obs  CustomerID  Employed   Race  Married  State  CreditScore
+-----  ----------  --------  -----  -------  -----  -----------
+    1           1  Y         White  N        GA             712
+    2           2  Y         Black  Y        GA             655
+    3           4  Y         White  Y        GA             780
+    4           7  Y         Black  Y        GA             699
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_baseball_ifthendo",
+  "source_file": "sas_applications_all/note/applications/app2.sas",
+  "source_blob_sha": "2335353cf5eaf492946cf80b37e6c5f67693a343",
+  "source_commit": "532a4befb0376b5a327c2ba7e6b94ea223d2bbff",
+  "notes": "Two IF-THEN-DO/OUTPUT multi-table splits of sashelp.baseball by Salary tier (three-way and named-tier variants), plus PROC PRINT/CONTENTS. sashelp.baseball is a bundled reference table so no substitution was needed; logic and the original Turkish comment are unchanged."
+}

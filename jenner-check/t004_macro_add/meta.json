@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_add",
+  "source_file": "sas_applications_all/note/applications/macro.sas",
+  "source_blob_sha": "006cd3c5880e3705782f740e0b858b14525344ef",
+  "source_commit": "532a4befb0376b5a327c2ba7e6b94ea223d2bbff",
+  "notes": "Two macro-facility exercises unchanged from the source: %macro add(a,b) using %eval to add two arguments, and %macro print_numbers looping %do i=1 %to 10 to write each number to the log. No substitution needed -- this excerpt was already self-contained."
+}

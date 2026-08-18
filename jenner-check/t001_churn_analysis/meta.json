@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_churn_analysis",
+  "source_file": "churn_analysis.sas",
+  "source_blob_sha": "e61763b218552c836bbd93378e6fdbbb7b47984c",
+  "source_commit": "532a4befb0376b5a327c2ba7e6b94ea223d2bbff",
+  "notes": "Churn-modelling mini-project: PROC IMPORT+CONTENTS+PRINT+MEANS+FREQ+SGPLOT+SGSCATTER plus feature engineering and Geography/Gender recoding DATA steps. Original read Churn_Predictions.csv via a SAS Studio FILESRVC path and persisted to a CAS library; those two CAS-session-only pieces were dropped and PROC IMPORT was replaced with an inline DATALINES sample carrying the same 14 columns (synthetic values, not the repo's real rows) so the bundle runs standalone. All PROC steps and DATA step logic are unchanged from the original."
+}

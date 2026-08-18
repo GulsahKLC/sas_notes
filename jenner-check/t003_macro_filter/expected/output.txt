@@ -1,0 +1,5 @@
+
+  Obs       MAKE        MODEL   MSRP  HORSEPOWER
+-----  ---------  -----------  -----  ----------
+   95  Chevrolet  E556 Pickup  30485         271
+

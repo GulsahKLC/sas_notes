@@ -1,0 +1,364 @@
+
+  Obs   MAKE     MODEL    TYPE  ORIGIN  DRIVETRAIN   MSRP  INVOICE  ENGINESIZE  CYLINDERS  HORSEPOWER  MPG_CITY  MPG_HIGHWAY  WEIGHT  WHEELBASE  LENGTH
+-----  -----  --------  ------  ------  ----------  -----  -------  ----------  ---------  ----------  --------  -----------  ------  ---------  ------
+    1  Acura  A334 4dr  Sedan   Asia    Rear        24620    21911         2.6          6         227        21           26    3545        102     178
+    2  Acura  A764 4dr  Sedan   Asia    Front       23010    20478         2.9          6         231        21           33    3275        109     193
+    3  Acura  A804 4dr  Sedan   Asia    Front       32010    28488         2.8          6         223        22           27    2735        102     174
+    4  Acura  E162 4dr  Sedan   Asia    Front       20645    18993         2.5          6         196        20           31    3470        104     174
+    5  Acura  E592 4dr  Sedan   Asia    Front       26255    24154         2.9          6         200        20           30    3195        111     190
+    6  Acura  G643 2dr  Sports  Asia    All         48970    43093         3.6          8         334        16           23    3410        100     175
+    7  Acura  G839 SUV  SUV     Asia    Front       41670    37086         4.2          8         309        12           22    5260        111     175
+    8  Acura  K420 4dr  Sedan   Asia    Rear        29500    26550         2.9          6         169        18           27    3585        101     186
+    9  Acura  K890 4dr  Sedan   Asia    Front       23890    21501         2.5          6         165        19           28    2770        105     183
+   10  Acura  M471 2dr  Sports  Asia    Rear        49000    44590         3.6          8         318        15           28    3835        102     184
+
+... 90 more observations (showing 10 of 100)
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.cars
+Observations:  100
+Variables:     15
+Label:         Automobile specifications
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  -----------------------------------
+  1  CYLINDERS     Num      8          Number of cylinders
+  2  DRIVETRAIN   Char      8          Drive train type
+  3  ENGINESIZE    Num      8          Engine size (liters)
+  4  HORSEPOWER    Num      8          Maximum horsepower
+  5  INVOICE       Num      8          Invoice price
+  6  LENGTH        Num      8          Length in inches
+  7  MAKE         Char      9          Manufacturer
+  8  MODEL        Char     11          Model name
+  9  MPG_CITY      Num      8          City miles per gallon
+ 10  MPG_HIGHWAY   Num      8          Highway miles per gallon
+ 11  MSRP          Num      8          Manufacturer suggested retail price
+ 12  ORIGIN       Char      8          Region of origin
+ 13  TYPE         Char      8          Vehicle type
+ 14  WEIGHT        Num      8          Weight in pounds
+ 15  WHEELBASE     Num      8          Wheelbase in inches
+
+-------------------------------------------------------------------------------
+
+Manufacturer  Model name  Vehicle type  Manufacturer suggested retail price
+------------  ----------  ------------  -----------------------------------
+Lexus         C175 2dr    Sports                                      57360
+Manufacturer  Model name   Vehicle type  Region of origin  Drive train type  Manufacturer suggested retail price  Invoice price  Engine size (liters)  Number of cylinders  Maximum horsepower  City miles per gallon  Highway miles per gallon  Weight in pounds  Wheelbase in inches  Length in inches
+------------  -----------  ------------  ----------------  ----------------  -----------------------------------  -------------  --------------------  -------------------  ------------------  ---------------------  ------------------------  ----------------  -------------------  ----------------
+Acura         A764 4dr     Sedan         Asia              Front                                           23010          20478                   2.9                    6                 231                     21                        33              3275                  109               193
+Acura         A804 4dr     Sedan         Asia              Front                                           32010          28488                   2.8                    6                 223                     22                        27              2735                  102               174
+Acura         E162 4dr     Sedan         Asia              Front                                           20645          18993                   2.5                    6                 196                     20                        31              3470                  104               174
+Acura         E592 4dr     Sedan         Asia              Front                                           26255          24154                   2.9                    6                 200                     20                        30              3195                  111               190
+Acura         G839 SUV     SUV           Asia              Front                                           41670          37086                   4.2                    8                 309                     12                        22              5260                  111               175
+Acura         K890 4dr     Sedan         Asia              Front                                           23890          21501                   2.5                    6                 165                     19                        28              2770                  105               183
+Acura         R678 4dr     Sedan         Asia              Front                                           31135          27398                   3.2                    8                 168                     24                        32              3235                  110               198
+Acura         R718 4dr     Sedan         Asia              Front                                           27135          23878                   2.5                    6                 160                     25                        33              3780                  103               180
+Acura         T506 4dr     Sedan         Asia              Front                                           21375          19451                   2.6                    6                 232                     23                        29              3160                  100               181
+Acura         T976 4dr     Sedan         Asia              Front                                           28770          26180                   2.8                    6                 228                     23                        30              2810                  105               192
+Acura         V321 Wagon   Wagon         Asia              Front                                           25180          22913                     3                    6                 173                     23                        27              3210                  100               177
+Honda         C323 4dr     Sedan         Asia              Front                                           30430          26778                   2.8                    6                 165                     24                        31              3560                  102               197
+Honda         G111 4dr     Sedan         Asia              Front                                           31890          29019                     3                    6                 167                     22                        27              2940                  106               198
+Honda         G151 4dr     Sedan         Asia              Front                                           20675          18814                   2.8                    6                 160                     22                        29              2860                  111               180
+Honda         M409 4dr     Sedan         Asia              Front                                           22310          19855                   3.2                    8                 228                     21                        33              3595                  101               192
+Honda         M839 4dr     Sedan         Asia              Front                                           27920          24848                   2.9                    6                 231                     20                        32              3325                  108               195
+Honda         R654 Wagon   Wagon         Asia              Front                                           21935          19522                   1.9                    4                 193                     21                        30              3445                  108               192
+Honda         S197 4dr     Sedan         Asia              Front                                           23770          21868                   1.9                    4                 230                     18                        28              2975                  105               181
+Honda         S237 4dr     Sedan         Asia              Front                                           25555          23510                   3.1                    6                 223                     19                        30              3520                  103               188
+Honda         V211 Hybrid  Hybrid        Asia              Front                                           20630          18773                   1.1                    4                  96                     58                        54              2520                  106               163
+Honda         V495 4dr     Sedan         Asia              Front                                           21405          19264                   2.9                    6                 196                     25                        27              3635                  100               174
+Honda         V925 4dr     Sedan         Asia              Front                                           19795          17815                   1.9                    4                 199                     25                        33              2900                  107               178
+Hyundai       A234 4dr     Sedan         Asia              Front                                           28670          25516                     3                    6                 232                     23                        30              3115                  100               189
+Hyundai       A274 4dr     Sedan         Asia              Front                                           30455          27104                   2.9                    6                 224                     23                        32              3660                  106               196
+Hyundai       A704 4dr     Sedan         Asia              Front                                           23065          20527                   2.7                    6                 228                     23                        31              3385                  101               185
+Hyundai       E962 4dr     Sedan         Asia              Front                                           31915          29361                     3                    6                 201                     21                        27              3040                  102               197
+Hyundai       G777 Wagon   Wagon         Asia              Front                                           34715          31937                     2                    6                 207                     22                        26              2980                  102               194
+Hyundai       K360 4dr     Sedan         Asia              Front                                           29550          26595                   2.6                    6                 192                     20                        33              3695                  105               191
+Hyundai       K790 4dr     Sedan         Asia              Front                                           27940          25146                     3                    6                 196                     20                        33              3425                  100               194
+Hyundai       R148 4dr     Sedan         Asia              Front                                           23790          20935                   1.9                    4                 169                     18                        29              3080                  101               180
+Hyundai       R188 4dr     Sedan         Asia              Front                                           25575          22506                   2.6                    6                 162                     19                        31              3620                  107               188
+Hyundai       S395 SUV     SUV           Asia              Front                                           27210          24489                   4.6                   12                 284                     18                        21              4840                  113               178
+Hyundai       T876 4dr     Sedan         Asia              Front                                           19820          18036                   1.9                    4                 233                     24                        26              3000                  111               189
+Hyundai       V691 Wagon   Wagon         Asia              Front                                           33840          30794                   3.1                    6                 147                     17                        24              3065                  103               185
+Kia           C173 4dr     Sedan         Asia              Front                                           20620          18145                   2.9                    6                 233                     18                        26              3455                  104               181
+Kia           C643 4dr     Sedan         Asia              Front                                           22225          19558                   2.5                    6                 229                     18                        27              3725                  108               178
+Kia           E888 Wagon   Wagon         Asia              Front                                           33635          29598                   2.6                    6                 152                     18                        24              3225                  104               177
+Kia           G471 4dr     Sedan         Asia              Front                                           31255          28442                   2.4                    6                 224                     24                        32              3030                  106               174
+Kia           M259 4dr     Sedan         Asia              Front                                           19710          17541                   2.6                    6                 201                     22                        27              3495                  103               175
+Kia           M299 4dr     Sedan         Asia              Front                                           21495          19130                   2.4                    6                 193                     23                        29              2955                  108               183
+Kia           M729 4dr     Sedan         Asia              Front                                           27105          24123                   2.8                    6                 197                     23                        28              3765                  107               186
+Kia           S557 4dr     Sedan         Asia              Front                                           23130          21279                   2.8                    6                 166                     21                        33              3690                  105               195
+Kia           V345 4dr     Sedan         Asia              Front                                           24590          22131                   2.9                    6                 168                     19                        29              3530                  102               184
+Kia           V385 4dr     Sedan         Asia              Front                                           26375          23737                   2.1                    6                 161                     20                        30              2990                  107               192
+Lexus         A124 4dr     Sedan         Asia              Front                                           27855          24790                   2.3                    6                 197                     25                        27              3555                  108               180
+Lexus         A594 4dr     Sedan         Asia              Front                                           22250          19802                   2.5                    6                 194                     25                        27              2745                  100               177
+Lexus         E382 4dr     Sedan         Asia              Front                                           29490          27130                   2.6                    6                 170                     23                        31              3210                  109               192
+Lexus         E422 4dr     Sedan         Asia              Front                                           31275          28773                   2.5                    6                 163                     24                        33              3130                  102               173
+Lexus         G137 Hybrid  Hybrid        Asia              Front                                           18830          17323                   1.6                    4                  92                     57                        53              3290                  107               187
+Lexus         K210 4dr     Sedan         Asia              Front                                           19735          17761                   2.6                    6                 165                     22                        28              3595                  107               175
+Lexus         M925 Wagon   Wagon         Asia              Front                                           31535          28381                     3                    6                 198                     22                        26              2845                   99               171
+Lexus         R508 4dr     Sedan         Asia              Front                                           30370          26725                   2.2                    6                 226                     21                        26              3170                  101               194
+Lexus         R938 4dr     Sedan         Asia              Front                                           28760          25308                   2.6                    6                 229                     20                        33              3520                  109               197
+Lexus         T296 4dr     Sedan         Asia              Front                                           24615          22399                   2.3                    6                 202                     18                        29              3635                  106               183
+Lexus         T336 4dr     Sedan         Asia              Front                                           26395          24019                   2.1                    6                 195                     19                        31              3095                  103               191
+Lexus         V543 SUV     SUV           Asia              Front                                           32030          28186                   3.6                    8                 262                     19                        21              3915                  110               181
+Mazda         C333 4dr     Sedan         Asia              Front                                           29515          25973                   2.7                    6                 230                     23                        31              3770                  101               177
+Mazda         C373 4dr     Sedan         Asia              Front                                           25515          22453                   1.9                    4                 223                     23                        33              3230                  106               185
+Mazda         C803 4dr     Sedan         Asia              Front                                           23905          21036                   2.3                    6                 226                     23                        32              2960                  106               188
+Mazda         G161 4dr     Sedan         Asia              Front                                           19755          17977                   2.6                    6                 199                     21                        29              3695                  103               174
+Mazda         M459 4dr     Sedan         Asia              Front                                           30395          27051                   2.2                    6                 191                     20                        27              3270                  105               193
+Mazda         M889 4dr     Sedan         Asia              Front                                           23000          20470                     2                    6                 194                     20                        26              3000                  105               196
+Mazda         S247 4dr     Sedan         Asia              Front                                           24635          22664                   2.4                    6                 167                     18                        30              3735                  102               182
+Mazda         V975 4dr     Sedan         Asia              Front                                           27880          25092                   2.3                    6                 231                     24                        27              3655                  104               191
+Nissan        C493 4dr     Sedan         Asia              Front                                           25410          22360                   1.9                    4                 202                     20                        29              3625                  110               187
+Nissan        C533 4dr     Sedan         Asia              Front                                           27195          23931                   3.1                    6                 194                     20                        31              3550                  104               195
+Nissan        C963 4dr     Sedan         Asia              Front                                           19805          17428                   2.1                    6                 198                     20                        30              2815                  103               198
+Nissan        G791 4dr     Sedan         Asia              Front                                           23045          20970                   2.1                    6                 193                     19                        27              3200                  101               181
+Nissan        K136 Wagon   Wagon         Asia              Front                                           30455          27714                   2.2                    6                 143                     19                        25              2840                  100               180
+Nissan        M619 4dr     Sedan         Asia              Front                                           32075          28546                     2                    6                 162                     25                        32              3125                  103               177
+Nissan        S407 4dr     Sedan         Asia              Front                                           20535          18892                   2.2                    6                 234                     23                        28              3585                  111               193
+Nissan        S877 4dr     Sedan         Asia              Front                                           27925          25691                   3.2                    8                 230                     23                        29              3240                  100               189
+Nissan        V705 4dr     Sedan         Asia              Front                                           31170          28053                   3.1                    6                 225                     22                        26              3160                  102               186
+Subaru        A210 Wagon   Wagon         Asia              Front                                           26260          23634                   2.3                    6                 227                     19                        29              3215                  110               182
+Subaru        C223 4dr     Sedan         Asia              Front                                           28700          25256                   1.9                    4                 196                     25                        28              3130                  108               194
+Subaru        C693 4dr     Sedan         Asia              Front                                           23090          20319                   2.9                    6                 192                     25                        29              3400                  101               179
+Subaru        G481 4dr     Sedan         Asia              Front                                           30335          27604                   3.1                    6                 168                     23                        32              2780                  110               194
+Subaru        M309 4dr     Sedan         Asia              Front                                           20580          18316                     3                    6                 233                     22                        29              3165                  111               177
+Subaru        S137 4dr     Sedan         Asia              Front                                           23820          21914                     3                    6                 228                     20                        26              3090                  109               174
+Subaru        S567 4dr     Sedan         Asia              Front                                           22215          20437                     2                    6                 231                     20                        33              2820                  109               189
+Subaru        S607 4dr     Sedan         Asia              Front                                           31215          28717                   3.2                    8                 224                     21                        27              2740                  102               196
+Subaru        V395 4dr     Sedan         Asia              Front                                           25455          22909                     2                    6                 201                     19                        31              3205                  111               186
+Toyota        A174 4dr     Sedan         Asia              Front                                           28720          25560                   2.7                    6                 229                     24                        28              3230                  104               193
+Toyota        C851 SUV     SUV           Asia              Front                                           30750          27982                   4.4                    8                 258                     17                        19              4360                  111               194
+Toyota        E432 4dr     Sedan         Asia              Front                                           30360          27931                   3.1                    6                 228                     23                        33              2880                  102               179
+Toyota        E902 4dr     Sedan         Asia              Front                                           31965          29407                   2.7                    6                 225                     23                        26              3615                  106               190
+Toyota        G247 Wagon   Wagon         Asia              Front                                           29375          27025                   2.1                    6                 181                     23                        31              2835                  102               176
+Toyota        K260 4dr     Sedan         Asia              Front                                           20600          18540                   3.1                    6                 197                     21                        30              3270                  103               176
+Toyota        R174 Hybrid  Hybrid        Asia              Front                                           24730          22009                   1.3                    4                  94                     53                        49              2905                   98               181
+Toyota        R988 4dr     Sedan         Asia              Front                                           23845          20983                     3                    6                 167                     20                        27              3190                  105               173
+Toyota        T346 4dr     Sedan         Asia              Front                                           25480          23186                     2                    6                 165                     18                        31              3305                  103               185
+Manufacturer  Model name   Vehicle type  Region of origin
+------------  -----------  ------------  ----------------
+Acura         A334 4dr     Sedan         Asia
+Acura         A764 4dr     Sedan         Asia
+Acura         A804 4dr     Sedan         Asia
+Acura         E162 4dr     Sedan         Asia
+Acura         E592 4dr     Sedan         Asia
+Acura         G643 2dr     Sports        Asia
+Acura         G839 SUV     SUV           Asia
+Acura         K420 4dr     Sedan         Asia
+Acura         K890 4dr     Sedan         Asia
+Acura         M471 2dr     Sports        Asia
+Acura         R248 4dr     Sedan         Asia
+Acura         R678 4dr     Sedan         Asia
+Acura         R718 4dr     Sedan         Asia
+Acura         S925 SUV     SUV           Asia
+Acura         T506 4dr     Sedan         Asia
+Acura         T976 4dr     Sedan         Asia
+Acura         V321 Wagon   Wagon         Asia
+Acura         V557 2dr     Sports        Asia
+Audi          A962 SUV     SUV           Europe
+Audi          C113 4dr     Sedan         Europe
+Audi          C543 4dr     Sedan         Europe
+Audi          E358 Wagon   Wagon         Europe
+Audi          E594 2dr     Sports        Europe
+Audi          G371 4dr     Sedan         Europe
+Audi          G801 4dr     Sedan         Europe
+Audi          G841 4dr     Sedan         Europe
+Audi          M199 4dr     Sedan         Europe
+Audi          M629 4dr     Sedan         Europe
+Audi          R680 2dr     Sports        Europe
+Audi          R876 SUV     SUV           Europe
+Audi          S457 4dr     Sedan         Europe
+Audi          S927 4dr     Sedan         Europe
+Audi          V285 4dr     Sedan         Europe
+Audi          V715 4dr     Sedan         Europe
+Audi          V755 4dr     Sedan         Europe
+BMW           A494 4dr     Sedan         Europe
+BMW           A964 4dr     Sedan         Europe
+BMW           E322 4dr     Sedan         Europe
+BMW           E752 4dr     Sedan         Europe
+BMW           E792 4dr     Sedan         Europe
+BMW           G999 SUV     SUV           Europe
+BMW           K150 4dr     Sedan         Europe
+BMW           K580 4dr     Sedan         Europe
+BMW           M395 Wagon   Wagon         Europe
+BMW           M631 2dr     Sports        Europe
+BMW           R408 4dr     Sedan         Europe
+BMW           R838 4dr     Sedan         Europe
+BMW           R878 4dr     Sedan         Europe
+BMW           T236 4dr     Sedan         Europe
+BMW           T666 4dr     Sedan         Europe
+BMW           V717 2dr     Sports        Europe
+BMW           V913 SUV     SUV           Europe
+Buick         C273 4dr     Sedan         USA
+Buick         C703 4dr     Sedan         USA
+Buick         E518 Wagon   Wagon         USA
+Buick         E754 2dr     Sports        USA
+Buick         E950 SUV     SUV           USA
+Buick         G101 4dr     Sedan         USA
+Buick         G531 4dr     Sedan         USA
+Buick         M359 4dr     Sedan         USA
+Buick         M789 4dr     Sedan         USA
+Buick         M829 4dr     Sedan         USA
+Buick         R136 SUV     SUV           USA
+Buick         S187 4dr     Sedan         USA
+Buick         S617 4dr     Sedan         USA
+Buick         T432 Wagon   Wagon         USA
+Buick         T668 2dr     Sports        USA
+Buick         V445 4dr     Sedan         USA
+Buick         V875 4dr     Sedan         USA
+Buick         V915 4dr     Sedan         USA
+Cadillac      A224 4dr     Sedan         USA
+Cadillac      A654 4dr     Sedan         USA
+Cadillac      C469 Wagon   Wagon         USA
+Cadillac      C705 2dr     Sports        USA
+Cadillac      E482 4dr     Sedan         USA
+Cadillac      E912 4dr     Sedan         USA
+Cadillac      E952 4dr     Sedan         USA
+Cadillac      G259 SUV     SUV           USA
+Cadillac      K310 4dr     Sedan         USA
+Cadillac      K740 4dr     Sedan         USA
+Cadillac      M555 Wagon   Wagon         USA
+Cadillac      M791 2dr     Sports        USA
+Cadillac      M987 SUV     SUV           USA
+Cadillac      R138 4dr     Sedan         USA
+Cadillac      R568 4dr     Sedan         USA
+Cadillac      T396 4dr     Sedan         USA
+Cadillac      T826 4dr     Sedan         USA
+Cadillac      T866 4dr     Sedan         USA
+Cadillac      V173 SUV     SUV           USA
+Chevrolet     A248 Pickup  Truck         USA
+Chevrolet     C433 4dr     Sedan         USA
+Chevrolet     C863 4dr     Sedan         USA
+Chevrolet     C903 4dr     Sedan         USA
+Chevrolet     E210 SUV     SUV           USA
+Chevrolet     E556 Pickup  Truck         USA
+Chevrolet     G261 4dr     Sedan         USA
+Chevrolet     G691 4dr     Sedan         USA
+Chevrolet     K506 Wagon   Wagon         USA
+Chevrolet     K742 2dr     Sports        USA
+Chevrolet     M519 4dr     Sedan         USA
+Manufacturer    Avg_MPG_City
+-------------  -------------
+Acura          20.1666666667
+BMW            20.8823529412
+Cadillac       20.4210526316
+Chrysler       20.2105263158
+Honda                   22.3
+Jeep           20.4444444444
+Lexus          22.5789473684
+Mercedes-Benz  20.1111111111
+Toyota         21.1363636364
+Volkswagen     20.0555555556
+Manufacturer  Model name   Vehicle type  Manufacturer suggested retail price
+------------  -----------  ------------  -----------------------------------
+Acura         A334 4dr     Sedan                                       24620
+Acura         A764 4dr     Sedan                                       23010
+Acura         E162 4dr     Sedan                                       20645
+Acura         E592 4dr     Sedan                                       26255
+Acura         K420 4dr     Sedan                                       29500
+Acura         K890 4dr     Sedan                                       23890
+Acura         R248 4dr     Sedan                                       25525
+Acura         R718 4dr     Sedan                                       27135
+Acura         T506 4dr     Sedan                                       21375
+Acura         T976 4dr     Sedan                                       28770
+Acura         V321 Wagon   Wagon                                       25180
+Audi          C113 4dr     Sedan                                       20670
+Audi          C543 4dr     Sedan                                       26275
+Audi          E358 Wagon   Wagon                                       28295
+Audi          G371 4dr     Sedan                                       29520
+Audi          G801 4dr     Sedan                                       22130
+Audi          G841 4dr     Sedan                                       23910
+Audi          M199 4dr     Sedan                                       25550
+Audi          S457 4dr     Sedan                                       21400
+Audi          S927 4dr     Sedan                                       28790
+Audi          V285 4dr     Sedan                                       24640
+Audi          V715 4dr     Sedan                                       23035
+BMW           A494 4dr     Sedan                                       26300
+BMW           A964 4dr     Sedan                                       20690
+BMW           E322 4dr     Sedan                                       29545
+BMW           E752 4dr     Sedan                                       22150
+BMW           E792 4dr     Sedan                                       23935
+BMW           K150 4dr     Sedan                                       19785
+BMW           M395 Wagon   Wagon                                       26195
+BMW           R408 4dr     Sedan                                       21420
+BMW           R838 4dr     Sedan                                       27030
+BMW           R878 4dr     Sedan                                       28815
+BMW           T236 4dr     Sedan                                       24665
+Buick         C273 4dr     Sedan                                       29565
+Buick         C703 4dr     Sedan                                       22175
+Buick         E518 Wagon   Wagon                                       24975
+Buick         G101 4dr     Sedan                                       19810
+Buick         M359 4dr     Sedan                                       21445
+Buick         M789 4dr     Sedan                                       27050
+Buick         M829 4dr     Sedan                                       28835
+Buick         R136 SUV     SUV                                         27470
+Buick         S187 4dr     Sedan                                       24690
+Buick         T432 Wagon   Wagon                                       24095
+Buick         V445 4dr     Sedan                                       26325
+Buick         V915 4dr     Sedan                                       27930
+Cadillac      A224 4dr     Sedan                                       29590
+Cadillac      A654 4dr     Sedan                                       22195
+Cadillac      C469 Wagon   Wagon                                       22000
+Cadillac      E482 4dr     Sedan                                       25440
+Cadillac      E912 4dr     Sedan                                       23830
+Cadillac      E952 4dr     Sedan                                       19830
+Cadillac      G259 SUV     SUV                                         29465
+Cadillac      K310 4dr     Sedan                                       21465
+Cadillac      K740 4dr     Sedan                                       27075
+Cadillac      M555 Wagon   Wagon                                       22875
+Cadillac      M987 SUV     SUV                                         28495
+Cadillac      R138 4dr     Sedan                                       24710
+Cadillac      T396 4dr     Sedan                                       26345
+Cadillac      T866 4dr     Sedan                                       27955
+Chevrolet     C433 4dr     Sedan                                       25465
+Chevrolet     C863 4dr     Sedan                                       23855
+Chevrolet     C903 4dr     Sedan                                       19855
+Chevrolet     G261 4dr     Sedan                                       21490
+Chevrolet     G691 4dr     Sedan                                       27100
+Chevrolet     K506 Wagon   Wagon                                       25115
+Chevrolet     M949 4dr     Sedan                                       22950
+Chevrolet     M989 4dr     Sedan                                       24735
+Chevrolet     S347 4dr     Sedan                                       20585
+Chevrolet     T592 Wagon   Wagon                                       25995
+Chevrolet     V175 4dr     Sedan                                       29610
+Chevrolet     V605 4dr     Sedan                                       22220
+Chrysler      A384 4dr     Sedan                                       25485
+Chrysler      C629 Wagon   Wagon                                       23895
+Chrysler      E212 4dr     Sedan                                       21515
+Chrysler      E642 4dr     Sedan                                       27120
+Chrysler      K900 4dr     Sedan                                       22970
+Chrysler      K940 4dr     Sedan                                       24755
+Chrysler      R298 4dr     Sedan                                       20605
+Chrysler      S543 Wagon   Wagon                                       23015
+Chrysler      T126 4dr     Sedan                                       29635
+Chrysler      T556 4dr     Sedan                                       22240
+Chrysler      T986 4dr     Sedan                                       27850
+Dodge         C123 4dr     Sedan                                       19750
+Dodge         C163 4dr     Sedan                                       28750
+Dodge         C593 4dr     Sedan                                       27145
+Dodge         G851 4dr     Sedan                                       22995
+Dodge         K666 Wagon   Wagon                                       21795
+Dodge         M249 4dr     Sedan                                       20630
+Dodge         M679 4dr     Sedan                                       26240
+Dodge         S507 4dr     Sedan                                       22265
+Dodge         S937 4dr     Sedan                                       27875
+Dodge         S977 4dr     Sedan                                       29655
+Dodge         V335 4dr     Sedan                                       25510
+Ford          A114 4dr     Sedan                                       28775
+Ford          A544 4dr     Sedan                                       27165
+Ford          A974 4dr     Sedan                                       19775
+Ford          E802 4dr     Sedan                                       23015
+Ford          E926 Pickup  Truck                                       29645
+Ford          K160 4dr     Sedan                                       24650
+Ford          K200 4dr     Sedan                                       20655
+Vehicle type  Avg_Horsepower
+------------  --------------
+SUV           247.0333333333
+Sports        299.5306122449
+Truck         239.4583333333

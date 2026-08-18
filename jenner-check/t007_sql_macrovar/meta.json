@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sql_macrovar",
+  "source_file": "sas_applications_all/note/applications/app4.sas",
+  "source_blob_sha": "944afbb147b887250f442e4f08bd3a8271869139",
+  "source_commit": "532a4befb0376b5a327c2ba7e6b94ea223d2bbff",
+  "notes": "Macro-variable-driven PROC SQL: %let State=GA; %let CreditMin=650; then create table Customer&State as select ... where State=\"&State\" and CreditScore > &CreditMin. Original read from an external sq.customer library not present in this repo; replaced with a small inline mock work.customer table (10 synthetic rows, same columns: CustomerID, Employed, Race, Married, State, CreditScore) built via DATALINES. Macro-variable logic and WHERE clause are unchanged from the original."
+}

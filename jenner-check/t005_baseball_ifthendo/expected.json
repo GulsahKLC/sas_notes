@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-18T15:35:00Z",
+  "_captured_run_id": "r_ee256870266f46979b6f0bd79f99b096",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote maaşı_yuksek (25 rows, 7 columns).",
+    "NOTE: Wrote x (46 rows, 7 columns).",
+    "NOTE: Wrote under_expectation (20 rows, 6 columns).",
+    "NOTE: Wrote average_expectation (26 rows, 6 columns).",
+    "NOTE: Wrote maasi_yuksek (25 rows, 6 columns).",
+    "NOTE: PROC CONTENTS completed: 71 observations, 24 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

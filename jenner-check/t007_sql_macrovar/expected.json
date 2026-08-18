@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:36:00Z",
+  "_captured_run_id": "r_0c5ecfb0e3c64a079f64d9b7e8b4ffd0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.customer (10 rows, 6 columns).",
+    "NOTE: Table CustomerGA created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
