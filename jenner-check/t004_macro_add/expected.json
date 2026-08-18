@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:34:30Z",
+  "_captured_run_id": "r_99ef4ae09cb94c2594f08c77ea190f19",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "result of adding 5 and 7 is: 12",
+    "Number: 1",
+    "Number: 10"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

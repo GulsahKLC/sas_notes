@@ -1,0 +1,13 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA one
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote one (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=one
+
+NOTE: PROC PRINT completed: 6 observations printed, 3 variables

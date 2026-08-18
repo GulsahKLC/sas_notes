@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA maaşı_yuksek x
+
+NOTE: Multi-output DATA step splits stream into: maaşı_yuksek x
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote maaşı_yuksek (25 rows, 7 columns).
+NOTE: Wrote x (46 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA under_expectation average_expectation maasi_yuksek
+
+NOTE: Multi-output DATA step splits stream into: under_expectation average_expectation maasi_yuksek
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote under_expectation (20 rows, 6 columns).
+NOTE: Wrote average_expectation (26 rows, 6 columns).
+NOTE: Wrote maasi_yuksek (25 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=maaşı_yuksek
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: PROC PRINT data=maasi_yuksek
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+NOTE: PROC CONTENTS data=sashelp.baseball
+
+NOTE: PROC CONTENTS completed: 71 observations, 24 variables

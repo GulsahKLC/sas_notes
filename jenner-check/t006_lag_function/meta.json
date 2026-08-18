@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_lag_function",
+  "source_file": "sas_applications_all/note/applications/advance_technique.sas",
+  "source_blob_sha": "41811d4b3b39a089efe0d8ed0f3e60a8b7a04c4f",
+  "source_commit": "532a4befb0376b5a327c2ba7e6b94ea223d2bbff",
+  "notes": "LAG1/LAG2 applied to a short inline DATALINES numeric stream, then PROC PRINT with the original title. Already self-contained in the source -- no substitution needed."
+}
